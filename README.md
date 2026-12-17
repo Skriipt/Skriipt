@@ -1,8 +1,8 @@
 <p>
-  <img src="./assets/readme/hero.svg" width="100%" alt="Hi, I'm Skriipt. Smart Home, Automation, Python, Applied AI.">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Hi, I'm Skriipt. Smart Home, Automation, Python, and Applied AI.">
 </p>
 
-I build practical tools and automations that make everyday life a little simpler.
+I build tools and automations that make everyday tasks easier.
 I work with **Home Assistant, Python, and applied AI**.
 
 ## A few things I've built
@@ -15,13 +15,13 @@ Bring supported Eufy scale measurements into Home Assistant over local Bluetooth
 
 ### [Studydrive PDF Downloader](https://github.com/Skriipt/studydrive-pdfdownloader)
 
-A Chromium extension that saves the PDF preview already loaded on Studydrive.
+Save a PDF preview that's already loaded on Studydrive.
 
-**Browser extension · JavaScript · PDF**
+**Chromium extension · JavaScript · PDF**
 
 ### [Twitch Stream Replacer](https://github.com/Skriipt/twitch-stream-replacer)
 
-Watch YouTube livestreams on Twitch while keeping the native Twitch chat.
+Watch a YouTube live stream on a Twitch channel page while keeping Twitch chat open.
 
 **Browser · JavaScript · Streaming**
 

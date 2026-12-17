@@ -1,56 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title" aria-describedby="desc">
   <title id="title">Hi, I'm Skriipt.</title>
-  <desc id="desc">Animated introduction on ink: the name Skriipt is set in warm white, two lilac squares drop in to become the dots of the two i letters, and a marker steps through the topics Smart Home, Automation, Python and Applied AI.</desc>
+  <desc id="desc">Smart Home, Automation, Python, and Applied AI.</desc>
   <style>
-@keyframes stage{0.0%{opacity:1} 93.636%{opacity:1} 99.091%{opacity:0} 100.0%{opacity:0}}
-@keyframes hi{0.0%{opacity:0;transform:translate(-10px,0px)} 0.909%{opacity:0;transform:translate(-10px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 7.273%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g0{0.0%{opacity:0;transform:translate(0px,18px)} 2.273%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 9.545%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g1{0.0%{opacity:0;transform:translate(0px,18px)} 3.091%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 10.364%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g2{0.0%{opacity:0;transform:translate(0px,18px)} 3.909%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 11.182%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g3{0.0%{opacity:0;transform:translate(0px,18px)} 4.727%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 12.0%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g4{0.0%{opacity:0;transform:translate(0px,18px)} 5.545%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 12.818%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g5{0.0%{opacity:0;transform:translate(0px,18px)} 6.364%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 13.636%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g6{0.0%{opacity:0;transform:translate(0px,18px)} 7.182%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 14.455%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes g7{0.0%{opacity:0;transform:translate(0px,18px)} 8.0%{opacity:0;transform:translate(0px,18px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 15.273%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes dot0{0.0%{opacity:0;transform:translate(0px,-46px)} 13.636%{opacity:0;transform:translate(0px,-46px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 20.0%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes dot1{0.0%{opacity:0;transform:translate(0px,-46px)} 17.273%{opacity:0;transform:translate(0px,-46px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 23.636%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes row0{0.0%{opacity:0;transform:translate(14px,0px)} 11.818%{opacity:0;transform:translate(14px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 18.182%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes row1{0.0%{opacity:0;transform:translate(14px,0px)} 12.909%{opacity:0;transform:translate(14px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 19.273%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes row2{0.0%{opacity:0;transform:translate(14px,0px)} 14.0%{opacity:0;transform:translate(14px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 20.364%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes row3{0.0%{opacity:0;transform:translate(14px,0px)} 15.091%{opacity:0;transform:translate(14px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 21.455%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes marker{0.0%{opacity:0;transform:translate(14px,0px)} 11.818%{opacity:0;transform:translate(14px,0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 18.182%{opacity:1;transform:translate(0,0)} 100.0%{opacity:1;transform:translate(0,0)}}
-@keyframes marker-move{0.0%{transform:translateY(0)} 28.636%{transform:translateY(0px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 32.727%{transform:translateY(52px)} 45.909%{transform:translateY(52px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 50.0%{transform:translateY(104px)} 63.182%{transform:translateY(104px);animation-timing-function:cubic-bezier(.22,.8,.3,1)} 67.273%{transform:translateY(156px)} 100.0%{transform:translateY(156px)}}
-@keyframes hl0{0.0%{fill:#f5f3ee} 28.636%{fill:#f5f3ee;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 32.727%{fill:#9390aa} 100.0%{fill:#9390aa}}
-@keyframes hl1{0.0%{fill:#9390aa} 28.636%{fill:#9390aa;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 32.727%{fill:#f5f3ee} 45.909%{fill:#f5f3ee;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 50.0%{fill:#9390aa} 100.0%{fill:#9390aa}}
-@keyframes hl2{0.0%{fill:#9390aa} 45.909%{fill:#9390aa;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 50.0%{fill:#f5f3ee} 63.182%{fill:#f5f3ee;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 67.273%{fill:#9390aa} 100.0%{fill:#9390aa}}
-@keyframes hl3{0.0%{fill:#9390aa} 63.182%{fill:#9390aa;animation-timing-function:cubic-bezier(.22,.8,.3,1)} 67.273%{fill:#f5f3ee} 100.0%{fill:#f5f3ee}}
-.s{animation:stage 11.0s linear infinite}
-.a{opacity:0}
-#hi{animation:hi 11.0s linear infinite;}
-#g0{animation:g0 11.0s linear infinite;}
-#g1{animation:g1 11.0s linear infinite;}
-#g2{animation:g2 11.0s linear infinite;}
-#g3{animation:g3 11.0s linear infinite;}
-#g4{animation:g4 11.0s linear infinite;}
-#g5{animation:g5 11.0s linear infinite;}
-#g6{animation:g6 11.0s linear infinite;}
-#g7{animation:g7 11.0s linear infinite;}
-#dot0{animation:dot0 11.0s linear infinite;}
-#dot1{animation:dot1 11.0s linear infinite;}
-#row0{animation:row0 11.0s linear infinite;}
-#row1{animation:row1 11.0s linear infinite;}
-#row2{animation:row2 11.0s linear infinite;}
-#row3{animation:row3 11.0s linear infinite;}
-#marker-in{animation:marker 11.0s linear infinite;}
-#marker-move{animation:marker-move 11.0s linear infinite;}
-#label0{animation:hl0 11.0s linear infinite;}
-#label1{animation:hl1 11.0s linear infinite;}
-#label2{animation:hl2 11.0s linear infinite;}
-#label3{animation:hl3 11.0s linear infinite;}
-@media (prefers-reduced-motion:reduce){.s,.s *{animation:none!important}}
+    @media (prefers-reduced-motion: no-preference) {
+      svg {
+        --ease: cubic-bezier(.22, .8, .3, 1);
+        --tour: 2.25s var(--ease) 2.6s forwards;
+      }
+
+      @keyframes greet { from { transform: translateX(-10px); } }
+      @keyframes rise { from { transform: translateY(18px); } }
+      @keyframes drop { from { opacity: 0; transform: translateY(-46px); } }
+      @keyframes slide { from { transform: translateX(14px); } }
+
+      #hi { animation: greet .7s var(--ease) .1s backwards; }
+
+      #name > * { animation: rise .8s var(--ease) backwards; }
+      #g0 { animation-delay: .25s; }
+      #g1 { animation-delay: .34s; }
+      #g2 { animation-delay: .43s; }
+      #g3 { animation-delay: .52s; }
+      #g4 { animation-delay: .61s; }
+      #g5 { animation-delay: .70s; }
+      #g6 { animation-delay: .79s; }
+      #g7 { animation-delay: .88s; }
+
+      #i-dots > * { animation: drop .7s var(--ease) 1.5s backwards; }
+      #dot1 { animation-delay: 1.9s; }
+
+      #topics > * { animation: slide .7s var(--ease) 1.3s backwards; }
+      #row1 { animation-delay: 1.42s; }
+      #row2 { animation-delay: 1.54s; }
+      #row3 { animation-delay: 1.66s; }
+
+      /* Each 20% interval moves the marker one row or holds it there. */
+      @keyframes move {
+        20%, 40% { transform: translateY(52px); }
+        60%, 80% { transform: translateY(104px); }
+        to { transform: translateY(156px); }
+      }
+      @keyframes first {
+        20%, to { fill: #9390aa; }
+      }
+      @keyframes second {
+        20%, 40% { fill: #f5f3ee; }
+        60%, to { fill: #9390aa; }
+      }
+      @keyframes third {
+        40% { fill: #9390aa; }
+        60%, 80% { fill: #f5f3ee; }
+      }
+      @keyframes last {
+        80% { fill: #9390aa; }
+        to { fill: #f5f3ee; }
+      }
+
+      #marker { animation: move var(--tour); }
+      #label0 { animation: first var(--tour); }
+      #label1 { animation: second var(--tour); }
+      #label2 { animation: third var(--tour); }
+      #label3 { animation: last var(--tour); }
+    }
   </style>
   <rect width="1200" height="300" rx="20" fill="#171821"/>
-  <g class="s" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text id="hi" x="64" y="80" font-size="38" fill="#bcb9ce">Hi, I'm</text>
     <g id="name" fill="#f5f3ee" aria-hidden="true">
       <path id="g0" d="M162.748046875 202.298828125Q162.748046875 210.267578125 159.8427734375 216.78369140625Q156.9375 223.2998046875 150.83642578125 227.9482421875Q144.7353515625 232.5966796875 135.23095703125 235.12841796875Q125.7265625 237.66015625 112.611328125 237.66015625Q100.990234375 237.66015625 92.1083984375 235.5849609375Q83.2265625 233.509765625 76.87646484375 229.4423828125Q70.5263671875 225.375 66.58349609375 219.35693359375Q62.640625 213.3388671875 60.8974609375 205.5361328125L84.5546875 201.634765625Q85.55078125 205.5361328125 87.4599609375 208.7734375Q89.369140625 212.0107421875 92.73095703125 214.37646484375Q96.0927734375 216.7421875 101.11474609375 218.02880859375Q106.13671875 219.3154296875 113.275390625 219.3154296875Q125.7265625 219.3154296875 132.32568359375 215.53857421875Q138.9248046875 211.76171875 138.9248046875 203.7099609375Q138.9248046875 198.8955078125 136.2685546875 195.82421875Q133.6123046875 192.7529296875 129.212890625 190.7607421875Q124.8134765625 188.7685546875 119.0859375 187.4404296875Q113.3583984375 186.1123046875 107.1328125 184.8671875Q102.15234375 183.705078125 97.171875 182.4599609375Q92.19140625 181.21484375 87.66748046875 179.4716796875Q83.1435546875 177.728515625 79.2421875 175.3212890625Q75.3408203125 172.9140625 72.47705078125 169.38623046875Q69.61328125 165.8583984375 67.99462890625 161.126953125Q66.3759765625 156.3955078125 66.3759765625 150.00390625Q66.3759765625 141.2880859375 69.8623046875 135.0625Q73.3486328125 128.8369140625 79.53271484375 124.89404296875Q85.716796875 120.951171875 94.2666015625 119.125Q102.81640625 117.298828125 112.943359375 117.298828125Q124.3984375 117.298828125 132.57470703125 119.08349609375Q140.7509765625 120.8681640625 146.27099609375 124.5205078125Q151.791015625 128.1728515625 154.98681640625 133.69287109375Q158.1826171875 139.212890625 159.6767578125 146.6005859375L135.9365234375 149.837890625Q134.1103515625 142.2841796875 128.50732421875 138.4658203125Q122.904296875 134.6474609375 112.4453125 134.6474609375Q105.970703125 134.6474609375 101.69580078125 135.76806640625Q97.4208984375 136.888671875 94.88916015625 138.7978515625Q92.357421875 140.70703125 91.2783203125 143.23876953125Q90.19921875 145.7705078125 90.19921875 148.5927734375Q90.19921875 152.9091796875 92.2744140625 155.68994140625Q94.349609375 158.470703125 98.0849609375 160.33837890625Q101.8203125 162.2060546875 107.00830078125 163.49267578125Q112.1962890625 164.779296875 118.421875 166.107421875Q123.900390625 167.26953125 129.2958984375 168.55615234375Q134.69140625 169.8427734375 139.5888671875 171.5859375Q144.486328125 173.3291015625 148.7197265625 175.8193359375Q152.953125 178.3095703125 156.06591796875 181.92041015625Q159.1787109375 185.53125 160.96337890625 190.51171875Q162.748046875 195.4921875 162.748046875 202.298828125Z"/>
@@ -68,8 +81,8 @@
     </g>
     <path d="M700 52V252" stroke="#2a2b3a" stroke-width="2" aria-hidden="true"/>
     <g id="topics">
-      <g id="marker"><g id="marker-in"><g id="marker-move"><rect x="760" y="58" width="22" height="22" rx="4" fill="#c4b5fd"/></g></g></g>
       <g id="row0">
+        <rect id="marker" x="760" y="58" width="22" height="22" rx="4" fill="#c4b5fd"/>
         <text x="806" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#9390aa">01</text>
         <text id="label0" x="852" y="80" font-size="34" font-weight="600" fill="#f5f3ee">Smart Home</text>
       </g>
